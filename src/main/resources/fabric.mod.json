@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "changemenu",
+  "version": "${version}",
+  "name": "Change Menu",
+  "description": "Customize the main menu: set your own picture (PNG/JPG/GIF) and looping music (OGG/WAV).",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.changemenu.ChangeMenuMod"]
+  },
+  "mixins": ["changemenu.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
